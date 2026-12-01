@@ -1,4 +1,4 @@
-# Code release. Natural cold start and knowledge attribution for ATT&CK technique inference
+# Natural cold start and knowledge attribution for ATT&CK technique inference
 
 Code, frozen configurations, the audit log and the per-report test outputs behind every table and figure of the
 submission. Third-party material is listed in `THIRD_PARTY.md`.
