@@ -1,0 +1,30 @@
+\begin{tabular}{lrrrrrr}
+\toprule
+ & \multicolumn{2}{c}{P4 random} & \multicolumn{2}{c}{P6 freq.-matched} & \multicolumn{2}{c}{P5 new} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+Model & mixed & cold-only & mixed & cold-only & mixed & cold-only \\
+\midrule
+RP3$\beta$ & 0.000 & 0.169 & 0.000 & 0.127 & 0.001 & 0.127 \\
+Mult-VAE & 0.000 & 0.201 & 0.000 & 0.168 & 0.000 & 0.094 \\
+\midrule
+AlphaRec-style$^\dagger$ & \textbf{0.092} & 0.419 & \textbf{0.128} & 0.479 & 0.042 & 0.118 \\
+\midrule
+MARec-style & 0.079 & 0.423 & 0.075 & 0.434 & 0.017 & 0.104 \\
+L3AE-style (bge-m3) & 0.025 & 0.314 & 0.067 & 0.316 & 0.021 & 0.240 \\
+KR-EASE & 0.035 & 0.338 & 0.065 & 0.383 & 0.026 & 0.217 \\
+KP-LAE (uniform) & 0.050 & 0.393 & 0.065 & 0.417 & 0.035 & \textbf{0.254} \\
+RP3$\beta$-K & 0.029 & \textbf{0.463} & 0.068 & 0.483 & 0.024 & 0.225 \\
+Route & 0.007 & 0.377 & 0.025 & \textbf{0.500} & 0.019 & 0.196 \\
+\midrule
+KR-EASE +cal & 0.070 & 0.339 & 0.079 & 0.385 & \textbf{0.060} & 0.206 \\
+KP-LAE +cal & 0.039 & 0.378 & 0.071 & 0.408 & 0.036 & 0.252 \\
+RP3$\beta$-K +cal & 0.042 & 0.446 & 0.062 & \textbf{0.500} & 0.045 & 0.229 \\
+\midrule
+KR-EASE +prop & 0.046 & 0.399 & 0.041 & 0.451 & 0.005 & 0.233 \\
+KP-LAE +prop & 0.005 & 0.455 & 0.031 & 0.394 & 0.000 & 0.201 \\
+RP3$\beta$-K +prop & 0.053 & 0.452 & 0.022 & 0.406 & 0.010 & 0.156 \\
+\midrule
+Hierarchy rule & 0.050 & 0.221 & 0.065 & 0.198 & 0.075 & 0.182 \\
+Content (NNLS) & 0.173 & 0.472 & 0.172 & 0.517 & 0.083 & 0.190 \\
+\bottomrule
+\end{tabular}

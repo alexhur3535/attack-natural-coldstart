@@ -1,0 +1,19 @@
+{
+ "variant": "kall",
+ "protocol": "P4",
+ "seed": 24,
+ "model": "rp3b_kall",
+ "criterion": "cold",
+ "hp": {
+  "alpha": 1.0,
+  "beta": 0.25,
+  "rho": 0.1
+ },
+ "mode": "test",
+ "v_all": {
+  "R@20": 0.46505748506254735,
+  "tailR@20<20": 0.052143362652916796,
+  "coldonly_R@10": 0.4110401002506266,
+  "cold_R@20": 0.002631578947368421
+ }
+}

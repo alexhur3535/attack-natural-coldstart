@@ -1,0 +1,18 @@
+{
+ "n_techniques": 627,
+ "n_early": 162,
+ "n_later": 465,
+ "early_tactics": [
+  "reconnaissance",
+  "resource-development",
+  "initial-access",
+  "execution"
+ ],
+ "later_share_of_techniques": 0.7416267942583732,
+ "early_rows_mass_to_later": 0.18625187592600792,
+ "early_rows_mass_to_early": 0.8137481240739921,
+ "later_rows_mass_to_later": 0.8911264018355347,
+ "early_rows_with_no_later_link": 0,
+ "prior": "th (txt 1, hier 1)",
+ "diag_zero": true
+}

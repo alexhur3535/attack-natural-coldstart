@@ -1,0 +1,4 @@
+seed,report_id,origin,groups,n_observed,n_hidden,target,target_train_freq,rank_krease_th,rank_ease,top_prior_links,observed
+5,4839,OpenCTI,,1,1,T1690 Prevent Command History Logging,9,18,>50,T1070.003 Clear Command History (0.037),T1070.003 Clear Command History
+5,5322,OpenCTI,,1,1,T1596 Search Open Technical Databases,4,1,>50,T1596.005 Scan Databases (0.182),T1596.005 Scan Databases
+5,2418,OpenCTI,,2,1,T1542 Pre-OS Boot,7,6,>50,T1542.003 Bootkit (0.130) / T1195.003 Compromise Hardware Supply Chain (0.011),T1195.003 Compromise Hardware Supply Chain / T1542.003 Bootkit

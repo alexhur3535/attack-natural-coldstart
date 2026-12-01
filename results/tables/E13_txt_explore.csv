@@ -1,0 +1,9 @@
+protocol,metric,a,b,a_value,b_value,diff,lo,hi,holm_p,status
+P1,F1,krease_txt,ease,0.1308,0.0690,+0.0618,+0.0453,+0.0802,0.000,exploratory
+P1,F1,krease_txt,multvae,0.1308,0.1232,+0.0077,-0.0139,+0.0298,0.454,exploratory
+P1,F2,krease_txt,ease,0.0979,0.0384,+0.0595,+0.0437,+0.0785,0.000,exploratory
+P1,F2,krease_txt,multvae,0.0979,0.0959,+0.0021,-0.0201,+0.0245,0.830,exploratory
+P2,F1,krease_txt,ease,0.1011,0.0604,+0.0407,+0.0276,+0.0540,0.000,exploratory
+P2,F1,krease_txt,multvae,0.1011,0.0859,+0.0152,-0.0035,+0.0349,0.112,exploratory
+P2,F2,krease_txt,ease,0.0683,0.0340,+0.0343,+0.0224,+0.0472,0.000,exploratory
+P2,F2,krease_txt,multvae,0.0683,0.0637,+0.0046,-0.0147,+0.0243,0.648,exploratory

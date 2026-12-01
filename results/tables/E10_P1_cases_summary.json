@@ -1,0 +1,23 @@
+{
+ "a_only_same_base_technique": 54,
+ "a_only_median_observed": 2.0,
+ "test_mean_observed": 5.471362574608053,
+ "test_median_observed": 4.0,
+ "protocol": "P1",
+ "seeds": [
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "a": "krease_th",
+ "b": "ease",
+ "criterion": "overall",
+ "k": 20,
+ "rare_threshold": 20,
+ "rare_targets_total": 1226,
+ "a_only_hits": 72,
+ "b_only_hits": 1,
+ "rule": "default_rng(2026) permutation of a-only cases, distinct report and target"
+}

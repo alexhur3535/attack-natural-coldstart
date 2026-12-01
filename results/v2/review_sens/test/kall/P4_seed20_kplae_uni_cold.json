@@ -1,0 +1,20 @@
+{
+ "variant": "kall",
+ "protocol": "P4",
+ "seed": 20,
+ "model": "kplae_uni",
+ "criterion": "cold",
+ "hp": {
+  "lam": 500.0,
+  "mu": 1000.0,
+  "g": 1.0,
+  "gamma": 0.1
+ },
+ "mode": "test",
+ "v_all": {
+  "R@20": 0.4957830274426062,
+  "tailR@20<20": 0.0859375,
+  "coldonly_R@10": 0.29483159117305463,
+  "cold_R@20": 0.027874564459930314
+ }
+}

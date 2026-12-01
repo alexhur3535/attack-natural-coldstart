@@ -1,0 +1,19 @@
+{
+ "variant": "k50glob",
+ "protocol": "P1",
+ "seed": 24,
+ "model": "rp3b_kall",
+ "criterion": "tail",
+ "hp": {
+  "alpha": 0.75,
+  "beta": 0.5,
+  "rho": 0.03
+ },
+ "mode": "test",
+ "v_all": {
+  "R@20": 0.5234471212580872,
+  "tailR@20<20": 0.1967871485943775,
+  "coldonly_R@10": NaN,
+  "cold_R@20": NaN
+ }
+}

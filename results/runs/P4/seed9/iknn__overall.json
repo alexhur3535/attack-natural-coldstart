@@ -1,0 +1,23 @@
+{
+ "protocol": "P4",
+ "seed": 9,
+ "model": "iknn",
+ "criterion": "overall",
+ "hp": {},
+ "summary": {
+  "excl": {
+   "n_reports": 384,
+   "n_tail<20": 384,
+   "n_tail<5": 384,
+   "R@10": 0.0,
+   "R@20": 0.0,
+   "R@50": 0.0,
+   "NDCG@20": 0.0,
+   "tailR@20<20": 0.0,
+   "tailR@20<5": 0.0,
+   "Cov@20": 0.39712918660287083,
+   "AvgPop@20": 372.49205729166664
+  }
+ },
+ "config_sha256": "f24575f08e52e42aab93fa22c313cf7c320c500355123f0efe565e4a85af470d"
+}

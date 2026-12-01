@@ -1,0 +1,15 @@
+== P0 (transductive, TIE eval)
+  tie_wals k4 reg1e-5 (1s)                 R@10 0.327 R@20 0.463 R@50 0.657 NDCG@20 0.282 tail<20 0.000 Cov 0.145
+  tie_wals k4 reg1e-5 (1s)     [TIE-style] R@10 0.266 R@20 0.413 R@50 0.627 NDCG@20 0.216 tail<20 0.000 Cov 0.124
+  wmf k32 a10 reg1 (28s)                   R@10 0.272 R@20 0.403 R@50 0.584 NDCG@20 0.236 tail<20 0.045 Cov 0.510
+  wmf k32 a10 reg1 (28s)       [TIE-style] R@10 0.155 R@20 0.308 R@50 0.544 NDCG@20 0.127 tail<20 0.033 Cov 0.534
+  bpr k16 ep5 (22s)                        R@10 0.285 R@20 0.427 R@50 0.642 NDCG@20 0.248 tail<20 0.031 Cov 0.817
+  bpr k16 ep5 (22s)            [TIE-style] R@10 0.214 R@20 0.353 R@50 0.600 NDCG@20 0.183 tail<20 0.029 Cov 0.828
+== P1 (fold-in for unseen reports)
+  tie_wals k4 reg1e-5                      R@10 0.303 R@20 0.434 R@50 0.630 NDCG@20 0.313 tail<20 0.000 Cov 0.134
+  wmf k32 a10 reg1                         R@10 0.276 R@20 0.388 R@50 0.571 NDCG@20 0.277 tail<20 0.037 Cov 0.477
+src/models/factor.py:138: RuntimeWarning: divide by zero encountered in log
+  lo = tf.constant(np.log(obs.astype(np.float32)))
+src/models/factor.py:139: RuntimeWarning: divide by zero encountered in log
+  ln = tf.constant(np.log(1.0 - obs.astype(np.float32)))
+  bpr k16 ep5 (78s)                        R@10 0.303 R@20 0.440 R@50 0.654 NDCG@20 0.322 tail<20 0.112 Cov 0.687

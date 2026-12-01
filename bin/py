@@ -1,0 +1,17 @@
+#!/usr/bin/env bash
+# Run Python from the miniconda env "krease" in isolated mode with the pip-installed
+# CUDA libraries on LD_LIBRARY_PATH (tensorflow 2.16.1 does not find them on its own).
+# The env root comes from $KREASE_ENV, else from bin/.krease_env (one line, not tracked).
+ENV=${KREASE_ENV:-$(cat "$(dirname "$0")/.krease_env" 2>/dev/null)}
+if [ -z "$ENV" ] || [ ! -x "$ENV/bin/python" ]; then
+  echo "bin/py. set KREASE_ENV to the root of the conda env (see README)" >&2
+  exit 1
+fi
+SP=$ENV/lib/python3.11/site-packages/nvidia
+LIBS=$(ls -d $SP/*/lib 2>/dev/null | tr '\n' ':')
+export LD_LIBRARY_PATH="${LIBS}${LD_LIBRARY_PATH}"
+export PATH="$SP/cuda_nvcc/bin:$PATH"
+export TF_CPP_MIN_LOG_LEVEL=${TF_CPP_MIN_LOG_LEVEL:-2}
+export PYTHONNOUSERSITE=1
+export TF_FORCE_GPU_ALLOW_GROWTH=true
+exec "$ENV/bin/python" -I "$@"

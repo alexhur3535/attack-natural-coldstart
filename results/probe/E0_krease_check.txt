@@ -1,0 +1,11 @@
+mu=0 max|KR-EASE - EASE| = 5.27e-16, max|diag| = 5.55e-17
+seed 0 w_all (200, 0, 0) w_tail (200, 200, 0)
+seed 1 w_all (200, 50, 0) w_tail (200, 200, 0.3)
+seed 2 w_all (200, 50, 0) w_tail (200, 200, 0.3)
+EASE                   Recall@20 0.509  tail Recall@20 0.097
+KR-EASE val overall    Recall@20 0.519  tail Recall@20 0.139
+KR-EASE val tail       Recall@20 0.498  tail Recall@20 0.194
+
+real	0m47.985s
+user	5m26.123s
+sys	0m45.119s

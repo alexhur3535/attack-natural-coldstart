@@ -1,0 +1,27 @@
+{
+ "protocol": "P4",
+ "seed": 6,
+ "model": "krease_use",
+ "criterion": "overall",
+ "hp": {
+  "lam": 50.0,
+  "mu": 10.0,
+  "gamma": 0.2
+ },
+ "summary": {
+  "excl": {
+   "n_reports": 248,
+   "n_tail<20": 248,
+   "n_tail<5": 248,
+   "R@10": 0.0,
+   "R@20": 0.0,
+   "R@50": 0.028225806451612902,
+   "NDCG@20": 0.0,
+   "tailR@20<20": 0.0,
+   "tailR@20<5": 0.0,
+   "Cov@20": 0.43859649122807015,
+   "AvgPop@20": 326.9663306451613
+  }
+ },
+ "config_sha256": "1b1ceafaad89cff33f059f65cb74f3117e8c7815b1a39a3620c34c9b4e7cb3df"
+}

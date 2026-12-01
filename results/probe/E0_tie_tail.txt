@@ -1,0 +1,7 @@
+EASE Recall@20 0.509  tail Recall@20 0.097
+val best overall Recall@20 0.515  tail Recall@20 0.140
+val tail, <=0.01 loss Recall@20 0.506  tail Recall@20 0.192
+
+real	0m45.658s
+user	6m6.784s
+sys	0m38.846s

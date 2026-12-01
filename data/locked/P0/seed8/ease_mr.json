@@ -1,0 +1,24 @@
+{
+ "protocol": "P0",
+ "seed": 8,
+ "model": "ease_mr",
+ "selection_metric": "tie",
+ "tail_loss": 0.01,
+ "selected": {
+  "overall": {
+   "lam": 600.0,
+   "gamma": 0.1
+  },
+  "tail": {
+   "lam": 300.0,
+   "gamma": 0.2
+  }
+ },
+ "grid": [],
+ "derived_from": {
+  "file": "data/locked/P0/seed8/krease_th.json",
+  "sha256": "c38a5e79f5a7371b881b10642bd336e79a9c61818df69a1d04e92467cb85c908"
+ },
+ "note": "matched-ridge control, lam = lam + mu of locked krease_th, same gamma, no tuning (post hoc)",
+ "git": "42b9400"
+}

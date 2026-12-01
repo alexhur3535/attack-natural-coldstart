@@ -1,0 +1,26 @@
+{
+ "protocol": "P4",
+ "seed": 6,
+ "model": "tie_wals",
+ "criterion": "overall",
+ "hp": {
+  "k": 4,
+  "reg": 0.0
+ },
+ "summary": {
+  "excl": {
+   "n_reports": 248,
+   "n_tail<20": 248,
+   "n_tail<5": 248,
+   "R@10": 0.0,
+   "R@20": 0.0,
+   "R@50": 0.0,
+   "NDCG@20": 0.0,
+   "tailR@20<20": 0.0,
+   "tailR@20<5": 0.0,
+   "Cov@20": 0.1594896331738437,
+   "AvgPop@20": 377.1858870967742
+  }
+ },
+ "config_sha256": "3c27470a416ed5bfd8d2d3a799e0d5c85444c2e0a7f0d7c6decdbc8ab3ef9601"
+}

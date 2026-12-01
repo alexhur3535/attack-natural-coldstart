@@ -1,0 +1,26 @@
+{
+ "protocol": "P4",
+ "seed": 7,
+ "model": "ease_pop",
+ "criterion": "tail",
+ "hp": {
+  "lam": 500.0,
+  "gamma": 0.1
+ },
+ "summary": {
+  "excl": {
+   "n_reports": 331,
+   "n_tail<20": 331,
+   "n_tail<5": 331,
+   "R@10": 0.0,
+   "R@20": 0.0,
+   "R@50": 0.0030211480362537764,
+   "NDCG@20": 0.0,
+   "tailR@20<20": 0.0,
+   "tailR@20<5": 0.0,
+   "Cov@20": 0.2966507177033493,
+   "AvgPop@20": 374.9510574018127
+  }
+ },
+ "config_sha256": "0b4e97d2c15aaa7e2a2295ddfae636cb52c9f7bf9014a8adbb05db54cca94116"
+}

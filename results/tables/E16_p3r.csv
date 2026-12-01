@@ -1,0 +1,17 @@
+protocol,row,metric,value,lo,hi,p,kr,ease
+P1,krease_th@overall - ease,R@20,+0.0119,+0.0072,+0.0175,0.000,0.5196,0.5076
+P1,krease_th@overall - ease,tailR@20<20,+0.0689,+0.0529,+0.0875,0.000,0.1673,0.0984
+P1,krease_th@tail - ease,R@20,+0.0049,-0.0005,+0.0105,0.076,0.5125,0.5076
+P1,krease_th@tail - ease,tailR@20<20,+0.0896,+0.0727,+0.1094,0.000,0.1879,0.0984
+P3,krease_th@overall - ease,R@20,-0.0017,-0.0036,+0.0001,0.064,0.4046,0.4063
+P3,krease_th@overall - ease,tailR@20<20,+0.0059,+0.0015,+0.0116,0.008,0.0284,0.0225
+P3,krease_th@tail - ease,R@20,-0.0054,-0.0077,-0.0031,0.000,0.4009,0.4063
+P3,krease_th@tail - ease,tailR@20<20,+0.0058,+0.0013,+0.0115,0.016,0.0284,0.0225
+P3R,krease_th@overall - ease,R@20,+0.0003,-0.0014,+0.0022,0.732,0.4513,0.4510
+P3R,krease_th@overall - ease,tailR@20<20,+0.0066,-0.0000,+0.0134,0.052,0.0348,0.0282
+P3R,krease_th@tail - ease,R@20,-0.0017,-0.0041,+0.0010,0.204,0.4493,0.4510
+P3R,krease_th@tail - ease,tailR@20<20,+0.0171,+0.0096,+0.0262,0.000,0.0453,0.0282
+P3R,reach,share,0.5117,,,,767/1499,
+P3R,knowledge_only_th,R@20,0.1051,0.0989,0.1114,,,
+P3R,knowledge_only_th,tailR@20<20,0.1207,0.0995,0.1398,,,
+P3R,knowledge_only_th,tailR@20<5,0.1349,0.0859,0.1886,,,

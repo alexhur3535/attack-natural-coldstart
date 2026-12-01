@@ -1,0 +1,21 @@
+{
+ "n_points": 12,
+ "spearman": {
+  "cold_auc~kd5_single": [
+   0.762,
+   0.004
+  ],
+  "cold_auc~kd5_shapley": [
+   0.655,
+   0.0208
+  ],
+  "within_P6_cold_auc~kd5_single": [
+   0.771,
+   0.0724
+  ],
+  "within_P5_cold_auc~kd5_single": [
+   0.086,
+   0.8717
+  ]
+ }
+}

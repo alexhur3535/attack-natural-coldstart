@@ -1,0 +1,20 @@
+{
+ "variant": "k50glob",
+ "protocol": "P1",
+ "seed": 24,
+ "model": "kplae_uni",
+ "criterion": "tail",
+ "hp": {
+  "lam": 200.0,
+  "mu": 100.0,
+  "g": 0.0,
+  "gamma": 0.1
+ },
+ "mode": "test",
+ "v_all": {
+  "R@20": 0.5225104779859876,
+  "tailR@20<20": 0.14759036144578314,
+  "coldonly_R@10": NaN,
+  "cold_R@20": NaN
+ }
+}

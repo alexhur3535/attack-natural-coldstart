@@ -1,0 +1,27 @@
+{
+ "protocol": "P4",
+ "seed": 9,
+ "model": "krease_useleak",
+ "criterion": "overall",
+ "hp": {
+  "lam": 200.0,
+  "mu": 0.0,
+  "gamma": 0.2
+ },
+ "summary": {
+  "excl": {
+   "n_reports": 384,
+   "n_tail<20": 384,
+   "n_tail<5": 384,
+   "R@10": 0.0,
+   "R@20": 0.0,
+   "R@50": 0.020833333333333332,
+   "NDCG@20": 0.0,
+   "tailR@20<20": 0.0,
+   "tailR@20<5": 0.0,
+   "Cov@20": 0.40669856459330145,
+   "AvgPop@20": 328.39231770833334
+  }
+ },
+ "config_sha256": "b6b1d678d1758c1cc0355c822cb27480f2600160b32e88d2573e71d494cc2b0e"
+}

@@ -1,0 +1,126 @@
+{
+ "protocol": "P1",
+ "seed": 22,
+ "model": "rp3b_kall",
+ "criterion": "tail",
+ "hp": {
+  "alpha": 1.25,
+  "beta": 0.5,
+  "rho": 0.0
+ },
+ "mode": "test",
+ "v_all": {
+  "R@20": 0.5254318244728147,
+  "tailR@20<20": 0.20752244978895779,
+  "coldonly_R@10": NaN,
+  "cold_R@20": NaN
+ },
+ "v_none": {
+  "R@20": 0.5254318244728147,
+  "tailR@20<20": 0.20752244978895779,
+  "coldonly_R@10": NaN,
+  "cold_R@20": NaN
+ },
+ "shapley": {
+  "R@20": {
+   "txt": 0.0,
+   "hier": 0.0,
+   "tac": 0.0,
+   "dc": 0.0,
+   "mit": 0.0,
+   "emb": 0.0
+  },
+  "tailR@20<20": {
+   "txt": 0.0,
+   "hier": 0.0,
+   "tac": 0.0,
+   "dc": 0.0,
+   "mit": 0.0,
+   "emb": 0.0
+  },
+  "coldonly_R@10": {
+   "txt": 0.0,
+   "hier": 0.0,
+   "tac": 0.0,
+   "dc": 0.0,
+   "mit": 0.0,
+   "emb": 0.0
+  },
+  "cold_R@20": {
+   "txt": 0.0,
+   "hier": 0.0,
+   "tac": 0.0,
+   "dc": 0.0,
+   "mit": 0.0,
+   "emb": 0.0
+  }
+ },
+ "loro": {
+  "R@20": {
+   "txt": 0.0,
+   "hier": 0.0,
+   "tac": 0.0,
+   "dc": 0.0,
+   "mit": 0.0,
+   "emb": 0.0
+  },
+  "tailR@20<20": {
+   "txt": 0.0,
+   "hier": 0.0,
+   "tac": 0.0,
+   "dc": 0.0,
+   "mit": 0.0,
+   "emb": 0.0
+  },
+  "coldonly_R@10": {
+   "txt": NaN,
+   "hier": NaN,
+   "tac": NaN,
+   "dc": NaN,
+   "mit": NaN,
+   "emb": NaN
+  },
+  "cold_R@20": {
+   "txt": NaN,
+   "hier": NaN,
+   "tac": NaN,
+   "dc": NaN,
+   "mit": NaN,
+   "emb": NaN
+  }
+ },
+ "single": {
+  "R@20": {
+   "txt": 0.0,
+   "hier": 0.0,
+   "tac": 0.0,
+   "dc": 0.0,
+   "mit": 0.0,
+   "emb": 0.0
+  },
+  "tailR@20<20": {
+   "txt": 0.0,
+   "hier": 0.0,
+   "tac": 0.0,
+   "dc": 0.0,
+   "mit": 0.0,
+   "emb": 0.0
+  },
+  "coldonly_R@10": {
+   "txt": NaN,
+   "hier": NaN,
+   "tac": NaN,
+   "dc": NaN,
+   "mit": NaN,
+   "emb": NaN
+  },
+  "cold_R@20": {
+   "txt": NaN,
+   "hier": NaN,
+   "tac": NaN,
+   "dc": NaN,
+   "mit": NaN,
+   "emb": NaN
+  }
+ }
+}

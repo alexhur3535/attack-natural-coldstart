@@ -1,0 +1,11 @@
+{
+ "T2_max_ci_halfwidth": {
+  "R@20": 0.011,
+  "rare": 0.027
+ },
+ "T3_max_coldonly_ci_halfwidth": {
+  "P4": 0.026,
+  "P6": 0.049,
+  "P5": 0.043
+ }
+}

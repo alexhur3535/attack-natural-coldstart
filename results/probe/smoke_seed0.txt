@@ -1,0 +1,36 @@
+early-tactic techniques 162 of 627
+URL groups 5669 largest [13, 14, 14, 19, 19] singletons 5266
+== P0 seed 0 test reports 3290 fit rows 6269 {}
+  pop                n=3290 R@10 0.256 R@20 0.385 R@50 0.601 NDCG@20 0.222 tail<20 0.000 (n 445) tail<5 0.000 Cov 0.065 AvgPop 494
+  pop                [TIE-style] n=3290 R@10 0.224 R@20 0.348 R@50 0.576 NDCG@20 0.190 tail<20 0.000 (n 445) tail<5 0.000 Cov 0.032 AvgPop 530
+  iknn               n=3290 R@10 0.358 R@20 0.498 R@50 0.701 NDCG@20 0.302 tail<20 0.082 (n 445) tail<5 0.149 Cov 0.812 AvgPop 381
+  iknn               [TIE-style] n=3290 R@10 0.321 R@20 0.462 R@50 0.674 NDCG@20 0.275 tail<20 0.082 (n 445) tail<5 0.149 Cov 0.825 AvgPop 410
+  ease               n=3290 R@10 0.386 R@20 0.527 R@50 0.717 NDCG@20 0.329 tail<20 0.059 (n 445) tail<5 0.090 Cov 0.646 AvgPop 369
+  ease               [TIE-style] n=3290 R@10 0.323 R@20 0.472 R@50 0.688 NDCG@20 0.275 tail<20 0.055 (n 445) tail<5 0.082 Cov 0.649 AvgPop 403
+  krease(mu200,g.3)  n=3290 R@10 0.361 R@20 0.497 R@50 0.668 NDCG@20 0.309 tail<20 0.164 (n 445) tail<5 0.261 Cov 0.979 AvgPop 314
+  krease(mu200,g.3)  [TIE-style] n=3290 R@10 0.311 R@20 0.453 R@50 0.648 NDCG@20 0.265 tail<20 0.146 (n 445) tail<5 0.246 Cov 0.981 AvgPop 356
+  (5.8s)
+== P1 seed 0 test reports 428 fit rows 5642 {}
+  pop                n=428 R@10 0.220 R@20 0.349 R@50 0.561 NDCG@20 0.244 tail<20 0.000 (n 67) tail<5 0.000 Cov 0.051 AvgPop 658
+  iknn               n=428 R@10 0.322 R@20 0.464 R@50 0.683 NDCG@20 0.336 tail<20 0.149 (n 67) tail<5 0.385 Cov 0.593 AvgPop 500
+  ease               n=428 R@10 0.365 R@20 0.508 R@50 0.699 NDCG@20 0.372 tail<20 0.134 (n 67) tail<5 0.308 Cov 0.483 AvgPop 447
+  krease(mu200,g.3)  n=428 R@10 0.352 R@20 0.475 R@50 0.647 NDCG@20 0.362 tail<20 0.241 (n 67) tail<5 0.538 Cov 0.877 AvgPop 387
+  (0.4s)
+== P2 seed 0 test reports 458 fit rows 5643 {'n_groups': 5669, 'max_group': 19}
+  pop                n=458 R@10 0.221 R@20 0.327 R@50 0.569 NDCG@20 0.239 tail<20 0.000 (n 83) tail<5 0.000 Cov 0.049 AvgPop 657
+  iknn               n=458 R@10 0.339 R@20 0.463 R@50 0.684 NDCG@20 0.337 tail<20 0.143 (n 83) tail<5 0.333 Cov 0.592 AvgPop 494
+  ease               n=458 R@10 0.365 R@20 0.511 R@50 0.696 NDCG@20 0.376 tail<20 0.096 (n 83) tail<5 0.111 Cov 0.466 AvgPop 446
+  krease(mu200,g.3)  n=458 R@10 0.357 R@20 0.484 R@50 0.654 NDCG@20 0.361 tail<20 0.135 (n 83) tail<5 0.444 Cov 0.872 AvgPop 381
+  (0.4s)
+== P3 seed 0 test reports 354 fit rows 5642 {}
+  pop                n=354 R@10 0.212 R@20 0.348 R@50 0.557 NDCG@20 0.301 tail<20 0.000 (n 80) tail<5 0.000 Cov 0.040 AvgPop 672
+  iknn               n=354 R@10 0.248 R@20 0.394 R@50 0.622 NDCG@20 0.305 tail<20 0.046 (n 80) tail<5 0.000 Cov 0.463 AvgPop 483
+  ease               n=354 R@10 0.235 R@20 0.368 R@50 0.589 NDCG@20 0.278 tail<20 0.000 (n 80) tail<5 0.000 Cov 0.360 AvgPop 423
+  krease(mu200,g.3)  n=354 R@10 0.195 R@20 0.315 R@50 0.463 NDCG@20 0.233 tail<20 0.013 (n 80) tail<5 0.000 Cov 0.488 AvgPop 358
+  (0.3s)
+== P4 seed 0 test reports 428 fit rows 5015 {}
+  pop                n=137 R@10 0.000 R@20 0.000 R@50 0.000 NDCG@20 0.000 tail<20 0.000 (n 137) tail<5 0.000 Cov 0.048 AvgPop 562
+  iknn               n=137 R@10 0.000 R@20 0.000 R@50 0.000 NDCG@20 0.000 tail<20 0.000 (n 137) tail<5 0.000 Cov 0.270 AvgPop 449
+  ease               n=137 R@10 0.000 R@20 0.000 R@50 0.000 NDCG@20 0.000 tail<20 0.000 (n 137) tail<5 0.000 Cov 0.279 AvgPop 406
+  krease(mu200,g.3)  n=137 R@10 0.015 R@20 0.050 R@50 0.198 NDCG@20 0.015 tail<20 0.050 (n 137) tail<5 0.050 Cov 0.600 AvgPop 348
+  (0.2s)

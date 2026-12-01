@@ -1,0 +1,19 @@
+{
+ "variant": "k50ties",
+ "protocol": "P4",
+ "seed": 22,
+ "model": "rp3b_kall",
+ "criterion": "cold",
+ "hp": {
+  "alpha": 1.0,
+  "beta": 0.5,
+  "rho": 0.03
+ },
+ "mode": "test",
+ "v_all": {
+  "R@20": 0.5099076920546286,
+  "tailR@20<20": 0.12856529209621992,
+  "coldonly_R@10": 0.566832229580574,
+  "cold_R@20": 0.039735099337748346
+ }
+}

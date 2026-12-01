@@ -1,0 +1,201 @@
+{
+ "ties_at_top50": {
+  "txt": {
+   "rows_over_k": 627,
+   "rows_cut_inside_tie": 0,
+   "mean_tie_group": 0.0,
+   "kept_tied_mean_col_pos": null,
+   "dropped_tied_mean_col_pos": null
+  },
+  "hier": {
+   "rows_over_k": 0,
+   "rows_cut_inside_tie": 0,
+   "mean_tie_group": 0.0,
+   "kept_tied_mean_col_pos": null,
+   "dropped_tied_mean_col_pos": null
+  },
+  "tac": {
+   "rows_over_k": 282,
+   "rows_cut_inside_tie": 282,
+   "mean_tie_group": 55.226950354609926,
+   "kept_tied_mean_col_pos": 0.34232111438941165,
+   "dropped_tied_mean_col_pos": 0.4399710157167254
+  },
+  "dc": {
+   "rows_over_k": 535,
+   "rows_cut_inside_tie": 491,
+   "mean_tie_group": 26.89002036659878,
+   "kept_tied_mean_col_pos": 0.41873920455186897,
+   "dropped_tied_mean_col_pos": 0.440577500242037
+  },
+  "mit": {
+   "rows_over_k": 453,
+   "rows_cut_inside_tie": 421,
+   "mean_tie_group": 32.53919239904988,
+   "kept_tied_mean_col_pos": 0.6685542536139873,
+   "dropped_tied_mean_col_pos": 0.6210378883175579
+  },
+  "emb": {
+   "rows_over_k": 627,
+   "rows_cut_inside_tie": 0,
+   "mean_tie_group": 0.0,
+   "kept_tied_mean_col_pos": null,
+   "dropped_tied_mean_col_pos": null
+  }
+ },
+ "tactic_all": {
+  "n": 627,
+  "distinct_sets": 33,
+  "top_tactic": "stealth",
+  "top_share": 0.20414673046251994,
+  "identical_pair_share": 0.05761499304462143,
+  "tactic_counts": {
+   "stealth": 128,
+   "persistence": 102,
+   "privilege-escalation": 88,
+   "credential-access": 64,
+   "execution": 51,
+   "defense-impairment": 49,
+   "resource-development": 48,
+   "discovery": 47,
+   "command-and-control": 42,
+   "reconnaissance": 41,
+   "collection": 39,
+   "impact": 28,
+   "lateral-movement": 22,
+   "initial-access": 22,
+   "exfiltration": 19
+  }
+ },
+ "tactic_P5": {
+  "n": 79,
+  "distinct_sets": 21,
+  "top_tactic": "stealth",
+  "top_share": 0.24050632911392406,
+  "identical_pair_share": 0.09380071405387862,
+  "tactic_counts": {
+   "stealth": 19,
+   "defense-impairment": 18,
+   "persistence": 10,
+   "resource-development": 10,
+   "credential-access": 9,
+   "discovery": 5,
+   "execution": 4,
+   "command-and-control": 4,
+   "collection": 3,
+   "initial-access": 3,
+   "reconnaissance": 3,
+   "privilege-escalation": 2,
+   "impact": 2,
+   "exfiltration": 2,
+   "lateral-movement": 1
+  }
+ },
+ "tactic_P6": {
+  "n": 79.0,
+  "distinct_sets": 20.6,
+  "top_share": 0.22531645569620248,
+  "identical_pair_share": 0.07568971113274911,
+  "top_tactics": [
+   "privilege-escalation",
+   "stealth",
+   "persistence",
+   "stealth",
+   "persistence"
+  ]
+ },
+ "cooc_auc_P5": {
+  "txt": {
+   "auc": 0.6349558724747949,
+   "n": 71
+  },
+  "hier": {
+   "auc": 0.5232797475252284,
+   "n": 71
+  },
+  "tac": {
+   "auc": 0.5337690340864083,
+   "n": 71
+  },
+  "dc": {
+   "auc": 0.5758099025872236,
+   "n": 71
+  },
+  "mit": {
+   "auc": 0.5436285916204483,
+   "n": 71
+  },
+  "emb": {
+   "auc": 0.6468433616449267,
+   "n": 71
+  }
+ },
+ "cooc_auc_P6": {
+  "txt": {
+   "auc": 0.6508260962206067,
+   "n": 70.6
+  },
+  "hier": {
+   "auc": 0.5313038866108717,
+   "n": 70.6
+  },
+  "tac": {
+   "auc": 0.5419424652360494,
+   "n": 70.6
+  },
+  "dc": {
+   "auc": 0.6083819463917728,
+   "n": 70.6
+  },
+  "mit": {
+   "auc": 0.5760172290150168,
+   "n": 70.6
+  },
+  "emb": {
+   "auc": 0.6744881644575669,
+   "n": 70.6
+  }
+ },
+ "kd5_tactic_coldonly": {
+  "P6": {
+   "single": {
+    "mean": 0.13063413050005024,
+    "min": 0.03606093274726824,
+    "max": 0.17768638459189998,
+    "n": 10
+   },
+   "loro": {
+    "mean": 0.010760395707578817,
+    "min": -0.05625000000000002,
+    "max": 0.07042253521126768,
+    "n": 10
+   },
+   "shapley": {
+    "mean": 0.020575076315454723,
+    "min": -0.04703309498200557,
+    "max": 0.05997941291418631,
+    "n": 10
+   }
+  },
+  "P5": {
+   "single": {
+    "mean": 0.0010345873949687597,
+    "min": -0.05766807258844392,
+    "max": 0.05844046934153527,
+    "n": 10
+   },
+   "loro": {
+    "mean": -0.015836983638249456,
+    "min": -0.06444444444444444,
+    "max": 0.02702702702702703,
+    "n": 10
+   },
+   "shapley": {
+    "mean": -0.02289271113849057,
+    "min": -0.06169460302098451,
+    "max": 0.004180479175339265,
+    "n": 10
+   }
+  }
+ }
+}

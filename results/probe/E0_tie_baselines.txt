@@ -1,0 +1,10 @@
+('report', 'pop') Recall@20 0.368  NDCG@20 0.249
+('report', 'iknn') Recall@20 0.483  NDCG@20 0.350
+('report', 'ease') Recall@20 0.509  NDCG@20 0.375
+('source', 'pop') Recall@20 0.354  NDCG@20 0.245
+('source', 'iknn') Recall@20 0.464  NDCG@20 0.343
+('source', 'ease') Recall@20 0.497  NDCG@20 0.366
+
+real	0m2.862s
+user	0m25.261s
+sys	0m2.664s

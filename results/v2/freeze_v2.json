@@ -1,0 +1,282 @@
+{
+ "summary": "v2 design freeze 2026-11-29 (designed 2026-11-28 and 29 on dev seeds 0-2). Seeds 20-24 never used before. Protocols P1 P2 P4 P5(strict validation) P6(frequency-matched random cold). Selection exactly as src/v2/dev.py. overall = max val R@20. tail = max val rare R@20 within 0.01 of the best R@20. cold (P4, P6) = max val cold R@20 within 0.01. P5 cold = P4 cold choice (primary), cold_p6 = P6 cold choice (comparison). +cal, +prop and route keep their bases at the P1 overall choice of the same seed (P2 for route on P2). Mult-VAE tuned on P1 and P2 (v1 grid, 18 configs, CPU), reused from P1 on P4 P5 P6. Statistics. seed-stratified paired bootstrap over test reports, 1000 replicates, Holm within each family below. Neural GPU baselines (LightGCN, FlowCF, PIA, AlphaRec-style) come later under their own freeze event and change nothing here.",
+ "models": {
+  "P1": [
+   "pop",
+   "iknn",
+   "rp3b",
+   "rp3b_kth",
+   "rp3b_kall",
+   "hier_rule",
+   "content_th",
+   "content_nnls",
+   "ease",
+   "ease_pop",
+   "edlae",
+   "ease_dan",
+   "krease_th",
+   "l3ae_bge",
+   "l3ae_tfidf",
+   "marec",
+   "kplae_nnls",
+   "kplae_uni",
+   "multvae",
+   "route"
+  ],
+  "P2": [
+   "pop",
+   "iknn",
+   "rp3b",
+   "rp3b_kth",
+   "rp3b_kall",
+   "hier_rule",
+   "content_th",
+   "content_nnls",
+   "ease",
+   "ease_pop",
+   "edlae",
+   "ease_dan",
+   "krease_th",
+   "l3ae_bge",
+   "l3ae_tfidf",
+   "marec",
+   "kplae_nnls",
+   "kplae_uni",
+   "multvae",
+   "route"
+  ],
+  "P4": [
+   "pop",
+   "iknn",
+   "rp3b",
+   "rp3b_kth",
+   "rp3b_kall",
+   "hier_rule",
+   "content_th",
+   "content_nnls",
+   "ease",
+   "ease_pop",
+   "edlae",
+   "ease_dan",
+   "krease_th",
+   "l3ae_bge",
+   "l3ae_tfidf",
+   "marec",
+   "kplae_nnls",
+   "kplae_uni",
+   "krease_th_m",
+   "l3ae_tfidf_m",
+   "kplae_nnls_m",
+   "kplae_uni_m",
+   "kplae_nnls+cal",
+   "kplae_uni+cal",
+   "krease_th+cal",
+   "l3ae_bge+cal",
+   "l3ae_tfidf+cal",
+   "rp3b_kall+cal",
+   "rp3b_kth+cal",
+   "ease+prop",
+   "edlae+prop",
+   "kplae_nnls+prop",
+   "kplae_uni+prop",
+   "krease_th+prop",
+   "rp3b+prop",
+   "rp3b_kall+prop",
+   "rp3b_kth+prop",
+   "multvae",
+   "route"
+  ],
+  "P5": [
+   "pop",
+   "iknn",
+   "rp3b",
+   "rp3b_kth",
+   "rp3b_kall",
+   "hier_rule",
+   "content_th",
+   "content_nnls",
+   "ease",
+   "ease_pop",
+   "edlae",
+   "ease_dan",
+   "krease_th",
+   "l3ae_bge",
+   "l3ae_tfidf",
+   "marec",
+   "kplae_nnls",
+   "kplae_uni",
+   "krease_th_m",
+   "l3ae_tfidf_m",
+   "kplae_nnls_m",
+   "kplae_uni_m",
+   "kplae_nnls+cal",
+   "kplae_uni+cal",
+   "krease_th+cal",
+   "l3ae_bge+cal",
+   "l3ae_tfidf+cal",
+   "rp3b_kall+cal",
+   "rp3b_kth+cal",
+   "ease+prop",
+   "edlae+prop",
+   "kplae_nnls+prop",
+   "kplae_uni+prop",
+   "krease_th+prop",
+   "rp3b+prop",
+   "rp3b_kall+prop",
+   "rp3b_kth+prop",
+   "multvae",
+   "route"
+  ],
+  "P6": [
+   "pop",
+   "iknn",
+   "rp3b",
+   "rp3b_kth",
+   "rp3b_kall",
+   "hier_rule",
+   "content_th",
+   "content_nnls",
+   "ease",
+   "ease_pop",
+   "edlae",
+   "ease_dan",
+   "krease_th",
+   "l3ae_bge",
+   "l3ae_tfidf",
+   "marec",
+   "kplae_nnls",
+   "kplae_uni",
+   "krease_th_m",
+   "l3ae_tfidf_m",
+   "kplae_nnls_m",
+   "kplae_uni_m",
+   "kplae_nnls+cal",
+   "kplae_uni+cal",
+   "krease_th+cal",
+   "l3ae_bge+cal",
+   "l3ae_tfidf+cal",
+   "rp3b_kall+cal",
+   "rp3b_kth+cal",
+   "ease+prop",
+   "edlae+prop",
+   "kplae_nnls+prop",
+   "kplae_uni+prop",
+   "krease_th+prop",
+   "rp3b+prop",
+   "rp3b_kall+prop",
+   "rp3b_kth+prop",
+   "multvae",
+   "route"
+  ]
+ },
+ "families": {
+  "F1_warm": {
+   "protocols": [
+    "P1",
+    "P2"
+   ],
+   "criterion": "overall",
+   "metrics": [
+    "R@20",
+    "tailR@20<20"
+   ],
+   "pairs": [
+    [
+     "rp3b",
+     "krease_th"
+    ],
+    [
+     "rp3b",
+     "l3ae_tfidf"
+    ],
+    [
+     "rp3b",
+     "l3ae_bge"
+    ],
+    [
+     "rp3b",
+     "kplae_uni"
+    ],
+    [
+     "rp3b",
+     "kplae_nnls"
+    ],
+    [
+     "rp3b",
+     "marec"
+    ],
+    [
+     "rp3b",
+     "ease_dan"
+    ],
+    [
+     "rp3b",
+     "edlae"
+    ],
+    [
+     "route",
+     "multvae"
+    ],
+    [
+     "route",
+     "rp3b"
+    ],
+    [
+     "route",
+     "rp3b_kall"
+    ]
+   ]
+  },
+  "F2_transfer": {
+   "protocols": [
+    "P4",
+    "P6",
+    "P5"
+   ],
+   "criterion": "cold",
+   "metrics": [
+    "coldonly_R@10"
+   ],
+   "pairs": [
+    [
+     "kplae_uni+prop",
+     "kplae_uni"
+    ],
+    [
+     "krease_th+prop",
+     "krease_th"
+    ],
+    [
+     "rp3b_kall+prop",
+     "rp3b_kall"
+    ]
+   ]
+  },
+  "F3_calibration": {
+   "protocols": [
+    "P5"
+   ],
+   "criterion_pair": [
+    "cold_p6",
+    "cold"
+   ],
+   "metrics": [
+    "cold_R@20",
+    "R@20"
+   ],
+   "models": [
+    "kplae_uni+cal",
+    "krease_th+cal",
+    "rp3b_kall+cal",
+    "route"
+   ]
+  }
+ },
+ "analyses": {
+  "KD1_KD2_KD3": "full TIE matrix, no folds, already run in dev (deterministic), rerun unchanged for the paper",
+  "KD4": "kd.kd4 on seeds 20-24 for P4 P6 P5 (descriptive, no model)",
+  "KD5": "attrib.py --mode test --protocols P1 P6 P5 --seeds 20-24 (Shapley of the six relations, hp fixed at the validation choice)",
+  "oracle_kb": "not run. no test-fold tuning of any kind"
+ },
+ "tie_break": "Selection. max() keeps the first config in grid order on ties. Ranking. dev.score sets raw linear scores within 1e-10 of the largest absolute score to 0 before the row z-score and rounds the final scores to 10 decimals (removes BLAS thread-count dependence). Recall, tail recall and NDCG use ties='expected' in src/eval/metrics.py, the exact expectation over a random order inside each tie group, so they do not depend on the ATT&CK ID column order (which follows age and frequency). Cov@20 and AvgPop@20 use one top 20 after a fixed random column permutation (seed 20261129). 2026-11-29, see PLAN_v2.md 11.1"
+}

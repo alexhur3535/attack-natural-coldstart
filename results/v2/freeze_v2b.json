@@ -1,0 +1,24 @@
+{
+ "summary": "v2b neural baselines, post hoc addition (2026-11-30). The v2 test of the closed-form models (freeze_v2, 2026-11-29) was already known when these were added. Pre-declared in the freeze_v2 summary (LightGCN, FlowCF, PIA, AlphaRec-style come later under their own freeze event and change nothing there). Grids designed on dev seeds 0-2 only (logs/v2/neural_dev, results/v2/dev). Test seeds 20-24, protocols P1 P2 P4 P6 P5, selection exactly as src/v2/dev.py through src/v2/run_neural_v2.py. lightgcn, flowcf and multvae_pia are tuned on P1 and P2, and P4, P6 and P5 reuse their distinct P1 overall and tail choices of the same seed (as the frozen Mult-VAE). alpharec uses its full grid on every protocol. multvae_pia keeps the Mult-VAE part at the frozen Mult-VAE overall choice of the same seed (P1, P2 for P2) and searches lambda only. Implementations and deviations from the authors' code are in the header of src/v2/neural_v2.py. Statistics as v2. families F4 and F5 below, Holm within each family and metric, written to results/v2/tables/families_v2b.csv by src/v2/aggregate_v2b.py. Everything here is reported as a post hoc addition.",
+ "models": {
+  "P1": ["lightgcn", "flowcf", "multvae_pia", "alpharec"],
+  "P2": ["lightgcn", "flowcf", "multvae_pia", "alpharec"],
+  "P4": ["lightgcn", "flowcf", "multvae_pia", "alpharec"],
+  "P6": ["lightgcn", "flowcf", "multvae_pia", "alpharec"],
+  "P5": ["lightgcn", "flowcf", "multvae_pia", "alpharec"]
+ },
+ "grids": {
+  "lightgcn": "v1 grid. layers {2,3,4} x reg {1e-4,1e-3,1e-2} x epochs {600,1200}, dim 64, lr 1e-3, batch 2048 (18 configs, 600 as a snapshot of the 1200 run)",
+  "flowcf": "n_steps {5,9,20} x epochs {1000,2000,4000}, s_steps 2, MLP 300-300, time embedding 10, lr 1e-3, batch 4096 (9 configs). dev. validation R@20 flat from 200 epochs, peak at 2000-4000, lower at 8000. s_steps 1 and 2 gave identical rankings on dev",
+  "multvae_pia": "Mult-VAE at its frozen overall choice, lambda {0.03,0.1,0.3,1,3} (5 configs). dev. selected lambda 1, 0.3, 0.1 on seeds 0-2, lambda 8 (the authors' start value) lowered validation R@20 on every seed",
+  "alpharec": "tau {0.15,0.2,0.3} x epochs {200,400,800}, 2 layers, bge-m3 1024 -> 1536 -> 64, 256 negatives, lr 5e-4, batch 4096 (9 configs). dev. tau 0.2 selected on all three seeds within tau {0.1,...,1.0}"
+ },
+ "families": {
+  "F4_neural_warm": {"protocols": ["P1", "P2"], "criterion": "overall", "metrics": ["R@20", "tailR@20<20"],
+   "pairs": [["route", "lightgcn"], ["route", "flowcf"], ["route", "multvae_pia"], ["route", "alpharec"], ["multvae_pia", "multvae"]]},
+  "F5_neural_cold": {"protocols": ["P4", "P6", "P5"], "criterion": "cold", "metrics": ["coldonly_R@10"],
+   "pairs": [["kplae_uni", "alpharec"], ["rp3b_kall", "alpharec"]]}
+ },
+ "predictions": "Written before the test from dev seeds 0-2 (P1 test-fold means of the dev seeds. route 0.558, multvae 0.554, multvae_pia 0.550, flowcf 0.528, lightgcn 0.512 (seed 0 only), alpharec 0.498, rare R@20 route 0.184, alpharec 0.157). (1) F4 R@20. route above lightgcn, flowcf and alpharec with Holm p < 0.05 on P1 and P2, route minus multvae_pia not significant. (2) F4 multvae_pia minus multvae not significant on either metric (PIA adds nothing on TIE). (3) F4 rare. no neural model significantly above route. (4) F5, from dev seed 0 only (cold-only R@10, cold criterion). P4 alpharec 0.316, kplae_uni 0.326, rp3b_kall 0.408. P6 alpharec 0.466, kplae_uni 0.370, rp3b_kall 0.420. P5 alpharec 0.123 (random 0.127), kplae_uni 0.318, rp3b_kall 0.308, alpharec with its P6 choice 0.218. Predicted. P4 alpharec below rp3b_kall and not different from kplae_uni. P6 no direction. P5 alpharec below both kplae_uni and rp3b_kall (text-only transfer collapses on new techniques as the description relation does in KD5).",
+ "tie_break": "same as v2. ties='expected', scores row z-scored and rounded to 1e-10"
+}
